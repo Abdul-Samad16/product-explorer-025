@@ -56,7 +56,7 @@ npm run dev
 
 ## Live Demo
 
-Coming soon
+https://product-explorer-025.vercel.app
 
 ## Screenshots
 
