@@ -1,16 +1,77 @@
-# React + Vite
+# Product Explorer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React app to browse products from a public API, search and filter them, view product details, and manage a shopping cart.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Product list fetched from the [DummyJSON](https://dummyjson.com/products) API, with loading and error states
+- Search with a 500ms debounce (custom `useDebounce` hook)
+- Category filter, which works together with search
+- Product detail page (`/product/:id`)
+- Cart built with Context API and `useReducer` (add, remove, change quantity)
+- Cart item count in the navbar and total price on the cart page
+- Cart saved in `localStorage`, so it stays after a page refresh
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React (Vite)
+- React Router
+- Tailwind CSS
+- DummyJSON API
 
-## Expanding the ESLint configuration
+## Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```
+src/
+├── components/   Navbar, ProductCard
+├── context/      CartContext, CartProvider
+├── hooks/        useCart, useDebounce
+├── pages/        Home, ProductDetail, Cart
+├── App.jsx
+└── main.jsx
+```
+
+## Getting Started
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/Abdul-Samad16/product-explorer-025.git
+cd product-explorer-025
+```
+
+2. Install dependencies
+
+```bash
+npm install
+```
+
+3. Start the development server
+
+```bash
+npm run dev
+```
+
+4. Open the link shown in the terminal (usually http://localhost:5173)
+
+## Live Demo
+
+Coming soon
+
+## Screenshots
+
+### Home
+![Home page](screenshots/home.png)
+
+### Search and Filter
+![Search and filter](screenshots/search.png)
+
+### Product Detail
+![Product detail](screenshots/detail.png)
+
+### Cart
+![Cart page](screenshots/cart.png)
+
+## Author
+
+Abdul Samad
